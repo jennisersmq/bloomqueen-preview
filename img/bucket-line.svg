@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 76 720 236" width="720" height="236" role="img" aria-labelledby="bl-title">
+  <title id="bl-title">A line of four people passing buckets of water. The second person has stopped, so the third person carries two buckets.</title>
+
+  <!-- ground -->
+  <line x1="0" y1="301" x2="720" y2="301" stroke="#E0C6B8" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Person 1 (navy): passing a full bucket to the right -->
+  <g>
+    <circle cx="100" cy="118" r="22" fill="#141740"/>
+    <rect x="78" y="146" width="44" height="78" rx="18" fill="#141740"/>
+    <g stroke="#141740" stroke-width="16" stroke-linecap="round" fill="none">
+      <line x1="90" y1="220" x2="88" y2="292"/>
+      <line x1="110" y1="220" x2="112" y2="292"/>
+      <line x1="84" y1="160" x2="72" y2="214"/>
+    </g>
+    <path d="M152,190 L192,190 L188,228 L156,228 Z" fill="#E0C6B8" stroke="#141740" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="172" cy="190" rx="17" ry="4" fill="#8FB8D8"/>
+    <path d="M154,190 Q172,166 190,190" fill="none" stroke="#141740" stroke-width="4" stroke-linecap="round"/>
+    <line x1="116" y1="160" x2="172" y2="178" stroke="#141740" stroke-width="16" stroke-linecap="round"/>
+  </g>
+
+  <!-- arrow: bucket travels right -->
+  <g stroke="#141740" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="200" y1="140" x2="234" y2="140"/>
+    <path d="M225,132 L235,140 L225,148"/>
+  </g>
+
+  <!-- Person 2 (rose): stopped, slumped, arms hanging, empty bucket tipped over -->
+  <g>
+    <circle cx="280" cy="132" r="22" fill="#B8536A"/>
+    <rect x="248" y="154" width="44" height="72" rx="18" fill="#B8536A"/>
+    <g stroke="#B8536A" stroke-width="16" stroke-linecap="round" fill="none">
+      <line x1="260" y1="222" x2="258" y2="292"/>
+      <line x1="280" y1="222" x2="282" y2="292"/>
+      <line x1="250" y1="168" x2="242" y2="234"/>
+      <line x1="290" y1="168" x2="298" y2="234"/>
+    </g>
+    <g transform="translate(316,280) rotate(90)">
+      <path d="M-20,-19 L20,-19 L16,19 L-16,19 Z" fill="#E0C6B8" stroke="#141740" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M-18,-19 Q0,-43 18,-19" fill="none" stroke="#141740" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <ellipse cx="362" cy="298" rx="12" ry="3" fill="#8FB8D8"/>
+  </g>
+
+  <!-- Person 3 (red): leaning, knees bent, a full bucket in each hand -->
+  <g>
+    <circle cx="468" cy="126" r="22" fill="#E5202A"/>
+    <rect x="428" y="156" width="44" height="70" rx="18" fill="#E5202A" transform="rotate(10 450 226)"/>
+    <g stroke="#E5202A" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M438,222 L426,260 L436,292"/>
+      <path d="M462,226 L476,262 L466,292"/>
+    </g>
+    <path d="M368,218 L408,218 L404,256 L372,256 Z" fill="#E0C6B8" stroke="#141740" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="388" cy="218" rx="17" ry="4" fill="#8FB8D8"/>
+    <path d="M370,218 Q388,194 406,218" fill="none" stroke="#141740" stroke-width="4" stroke-linecap="round"/>
+    <path d="M492,218 L532,218 L528,256 L496,256 Z" fill="#E0C6B8" stroke="#141740" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="512" cy="218" rx="17" ry="4" fill="#8FB8D8"/>
+    <path d="M494,218 Q512,194 530,218" fill="none" stroke="#141740" stroke-width="4" stroke-linecap="round"/>
+    <g stroke="#E5202A" stroke-width="16" stroke-linecap="round" fill="none">
+      <line x1="446" y1="168" x2="388" y2="206"/>
+      <line x1="480" y1="172" x2="512" y2="206"/>
+    </g>
+    <!-- sweat drops -->
+    <g fill="#8FB8D8">
+      <path d="M432,103 C436,109 438,113 438,115 A6,6 0 0 1 426,115 C426,113 428,109 432,103 Z"/>
+      <path d="M502,91 C506,97 508,101 508,103 A6,6 0 0 1 496,103 C496,101 498,97 502,91 Z"/>
+      <path d="M509,117 C513,123 515,127 515,129 A6,6 0 0 1 503,129 C503,127 505,123 509,117 Z"/>
+    </g>
+    <!-- strain marks -->
+    <g stroke="#E5202A" stroke-width="4" stroke-linecap="round" fill="none">
+      <line x1="406" y1="174" x2="396" y2="164"/>
+      <line x1="396" y1="182" x2="384" y2="176"/>
+      <line x1="498" y1="174" x2="508" y2="164"/>
+      <line x1="508" y1="182" x2="520" y2="176"/>
+    </g>
+  </g>
+
+  <!-- Person 4 (navy): arms open, ready to receive -->
+  <g>
+    <circle cx="620" cy="118" r="22" fill="#141740"/>
+    <rect x="598" y="146" width="44" height="78" rx="18" fill="#141740"/>
+    <g stroke="#141740" stroke-width="16" stroke-linecap="round" fill="none">
+      <line x1="610" y1="220" x2="608" y2="292"/>
+      <line x1="630" y1="220" x2="632" y2="292"/>
+      <line x1="602" y1="160" x2="558" y2="174"/>
+      <line x1="638" y1="160" x2="682" y2="176"/>
+    </g>
+  </g>
+</svg>
